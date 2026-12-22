@@ -1,0 +1,1 @@
+{"name":"prowider","private":true,"type":"module","scripts":{"dev":"next dev","build":"next build","start":"next start","db:setup":"node --env-file=.env scripts/setup.mjs"},"dependencies":{"next":"^15","react":"^19","react-dom":"^19","pg":"^8"}}
